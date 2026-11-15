@@ -1,5 +1,6 @@
 **AIL**
 - [[Home]]
+- **[[Agent benchmark|Agent-Benchmark]]**
 - [[Getting Started]]
 - [Tutorial](https://github.com/kksimp/ail/blob/main/docs/tutorial.md)
 - [[Language Tour]]

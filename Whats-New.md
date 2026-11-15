@@ -23,7 +23,7 @@ Highlights of v0.1.0, the first public release (2026-11-15). The full per-releas
 - `ail task` (ADR 0917), `ail mcp` (ADR 0918), `ail attach` with opt-in `--attach-input` (ADRs 0884, 0919), `ail replay --shrink` (ADR 0920) and probes (ADR 0921).
 - `ail lsp` (ADR 0966), `ail sanitize` (ADR 0967) and `ail leak` (ADR 0969).
 - `ail verify --diff` (ADR 0909) and `ail test --bundle-failure` (ADR 0910), both Accepted. Impact is field-level, and `ail diff` detects renames.
-- Agent end-to-end benchmark, AIL vs C (ADR 0916): the harness is on `main`; results are not published.
+- Agent end-to-end benchmark, AIL vs C and Rust (ADR 0916): first run of 480 trials published on the [[Agent benchmark|Agent-Benchmark]] page. Completion was a tie; C and Rust needed fewer correction rounds and cost less.
 
 ## Going public
 - [SECURITY.md](https://github.com/kksimp/ail/blob/main/SECURITY.md) and [CONTRIBUTING.md](https://github.com/kksimp/ail/blob/main/CONTRIBUTING.md) at the root; seed trust and release policy in ADR 0976 (Proposed until the designer approves the public release).

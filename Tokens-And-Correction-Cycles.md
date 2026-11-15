@@ -19,7 +19,7 @@ The speed tables, against C, Rust, Go and Python on Linux, macOS and Windows, ar
 
 ## Not measured: agent tokens and correction cycles
 
-- Not yet measured: output tokens, debug rounds, time and human nudges for the same agent on the same task in AIL, C, Rust and Python. Plan: [ADR 0916](https://github.com/kksimp/ail/blob/main/docs/decisions/0916-agent-end-to-end-benchmark.md); harness (`tools/agentbench`, AIL vs C only) is on main with no published trials.
+- Measured once, 2026-11-15: output tokens, fix rounds, cost and nudges for the same agent on the same eight tasks in AIL, C and Rust ([[Agent benchmark|Agent-Benchmark]]). Smaller AIL source did not mean fewer agent tokens: AIL agents wrote about as many output tokens as C and Rust agents (median 2,690 with the tools against 2,570 and 2,466), read more context, and needed more fix rounds (mean 0.88 against 0.38 and 0.47). Python was not in the run.
 - Not yet measured: whether compiler diagnostics reduce correction cycles. Hypothesis from ADR 0916: C starts faster because models have seen more of it, and AIL wins over the full cycle. That is a hypothesis; the benchmark may refute it.
 - The diagnostics audit (`docs/design/diagnostics-audit.md`) measures message quality, not agent outcomes; it is not evidence for this claim.
 
