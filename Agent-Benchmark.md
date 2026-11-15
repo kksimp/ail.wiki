@@ -1,5 +1,18 @@
 # Agent benchmark
 
+> **Correction (2026-11-15).** A review of all 480 E13 transcripts found that no C trial building a program from
+> scratch received its reference card (0 of 39): the card was just over the agent's 30 KB tool-output limit, and the
+> agents went ahead without it. Every plain AIL trial from scratch received its card (39 of 39). So on those tasks E13 compared AIL with its card
+> against C without one; Rust, whose card fit, is the like-for-like comparison there. The published figures stand as
+> measured, read with that in mind. E14 splits long docs, tells every arm that DOCS is a reference to consult as needed,
+> and records what each trial read.
+>
+> **Where AIL stands.** Models have seen far more C than AIL, and until they have seen AIL an agent needs more
+> iterations and more tokens in AIL than in C. E13 shows that. We believe adaptation (models that have seen AIL, and a
+> card written for them) and AIL's tooling (diagnostics that print the corrected line, `ail ask`, `ail card`) can close
+> the gap, and the next runs measure how far it has closed. The primary measure from E14 on is iterations to working
+> code on new code and on changes ([ADR 0916](https://github.com/kksimp/ail/blob/main/docs/decisions/0916-agent-end-to-end-benchmark.md)).
+
 **Does AIL make an AI agent better at engineering software, not just at generating code?** This page reports one controlled run of 480 trials, losses first. The same model gets the same tasks, specs, hidden tests, docs budget and limits in five setups, and the harness records what happened. Nothing below is self-reported by the agent.
 
 **Short answer from this run: no, not yet.** AIL agents finished as many tasks as C and Rust agents, and every arm hit the same two spec gaps. But C and Rust agents needed fewer correction rounds, read less context and cost less. AIL's agent tools narrowed the gap and won on the small fix tasks in an existing codebase. They did not close it.
